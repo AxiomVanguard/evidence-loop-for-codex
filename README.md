@@ -1,6 +1,6 @@
 # Evidence Loop for Codex
 
-[![Test audit helper](https://github.com/zhangzhenmeng67-prog/evidence-loop-for-codex/actions/workflows/test.yml/badge.svg)](https://github.com/zhangzhenmeng67-prog/evidence-loop-for-codex/actions/workflows/test.yml) · [中文说明](README.zh-CN.md)
+[![Test audit helper](https://github.com/AxiomVanguard/evidence-loop-for-codex/actions/workflows/test.yml/badge.svg)](https://github.com/AxiomVanguard/evidence-loop-for-codex/actions/workflows/test.yml) · [中文说明](README.zh-CN.md)
 
 **A research-oriented adaptation of [poteto (Lauren Tan)'s pstack](https://github.com/cursor/plugins/tree/main/pstack), built for Codex.**
 
