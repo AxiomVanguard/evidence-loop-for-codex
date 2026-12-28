@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "goal": "Verify a generated chart against its source table",
+  "criteria": [
+    {
+      "id": "values",
+      "expectation": "Displayed values agree with the source within stated tolerance",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "layout",
+      "expectation": "Labels and units are readable in the rendered chart",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "blockers": [],
+  "next_action": "Locate the source and render the chart."
+}
