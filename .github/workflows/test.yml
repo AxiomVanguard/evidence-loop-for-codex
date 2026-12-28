@@ -16,3 +16,4 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/audit.test.cjs
+      - run: node tests/research-demo.test.cjs

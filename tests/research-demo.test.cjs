@@ -1,0 +1,16 @@
+"use strict";
+const assert=require("assert");
+const {compare,main}=require("../examples/research-demo/check.cjs");
+const source=require("../examples/research-demo/source.json");
+const summary=require("../examples/research-demo/summary.json");
+const clone=x=>JSON.parse(JSON.stringify(x));
+const errors=compare(source,summary);
+assert.strictEqual(errors.length,2);
+assert(errors.some(e=>e.includes("case-B: value")));
+assert(errors.some(e=>e.includes("case-C: unit")));
+assert.deepStrictEqual(compare(source,clone(source)),[]);
+const rows=clone(source);rows.rows.pop();assert(compare(source,rows).some(e=>e.includes("missing")));
+const extra=clone(source);extra.rows.push({case:"extra",value:1,unit:"mm"});assert(compare(source,extra).some(e=>e.includes("extra")));
+const dup=clone(source);dup.rows.push(dup.rows[0]);assert.throws(()=>compare(source,dup),/duplicate/);
+assert.strictEqual(main([]),2);
+console.log("PASS: bad fixture is rejected, corrected fixture passes, missing/extra/duplicate rows rejected");

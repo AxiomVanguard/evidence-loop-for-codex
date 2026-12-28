@@ -1,6 +1,6 @@
 ---
 name: evidence-loop
-description: Drive complex, verifiable tasks to completion. Use for multi-step deliverables with acceptance criteria, iterative optimization, evidence-based verification, repeated-error prevention, or resuming interrupted work. Skip simple questions, one-off edits and open-ended exploration without an agreed target.
+description: Drive complex, verifiable research and engineering tasks to completion. Use for computational research, simulation, data and literature provenance, multi-step deliverables, iterative optimization, evidence-based verification, recurring-error prevention or resuming interrupted work. Skip trivial edits and simple questions.
 ---
 
 # Evidence Loop
@@ -14,7 +14,7 @@ Deliver a verified result, not a longer plan. Apply existing project rules, spec
 - Verify output or investigate discrepancies: [verification](references/verification.md).
 - Prevent a recurring error: [correction](references/correction.md).
 
-Read only relevant references. Combine modes when necessary, not by default.
+For scientific or academic work also read the [research lens](references/research.md) for data provenance, reproducibility and scientific evidence boundaries. Read only relevant references. Combine modes when necessary, not by default.
 
 ## Shared procedure
 

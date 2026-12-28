@@ -1,0 +1,20 @@
+{
+  "note": "Intentionally incorrect synthetic draft",
+  "rows": [
+    {
+      "case": "case-A",
+      "value": 12.5,
+      "unit": "mm"
+    },
+    {
+      "case": "case-B",
+      "value": 15.52,
+      "unit": "mm"
+    },
+    {
+      "case": "case-C",
+      "value": 11.75,
+      "unit": "cm"
+    }
+  ]
+}
